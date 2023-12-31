@@ -3,7 +3,7 @@ An external Python overlay that attaches/hooks onto a given Windows application 
 - Uses the [DearPyGui](https://github.com/hoffstadt/DearPyGui) (DPG) GUI framework for drawing (DX11)
 - Uses the PyWin32 library (Windows API) for attaching to the target application
 
-![Example](https://i.gyazo.com/8a00c8288d4830772c130d39fcff7c12.gif)
+[![The overlay follows a Notepad window and shows its process information](assets/demo.gif)](assets/demo.mp4)
 
 ## Installation
 Install the following dependencies:
